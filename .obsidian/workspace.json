@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Nice List.md",
+                "file": "To-do.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Nice List"
+              "title": "To-do"
             }
           },
           {
@@ -232,9 +232,9 @@
   },
   "active": "7e102f3e0ee94154",
   "lastOpenFiles": [
+    "Nice List.md",
     "Que (2-3Y).md",
     "DotNet Ques - Imp.md",
-    "Nice List.md",
     "SOLID.md",
     "Checklist.md",
     "To-do.md",
