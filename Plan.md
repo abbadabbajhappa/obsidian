@@ -20,3 +20,7 @@ Day 3 — Intermediate C# and .NET**
 - Garbage Collection
 - IDisposable and `using`
 - Practical interview scenarios
+
+
+
+![[Pasted image 20261229151527.png]]

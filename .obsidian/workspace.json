@@ -41,12 +41,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Middleware.md",
+                "file": "Plan.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Middleware"
+              "title": "Plan"
             }
           },
           {
@@ -246,8 +249,12 @@
   },
   "active": "65b24a6bd45e7bf5",
   "lastOpenFiles": [
-    "Plan.md",
+    "Pasted image 20261229151527.png",
     "Que (2-3Y).md",
+    "DotNet Ques - Imp.md",
+    "Encapsulation.md",
+    "Middleware.md",
+    "Plan.md",
     "Plan",
     "Abstraction.md",
     "APIs.md",
@@ -255,9 +262,6 @@
     "Azure.md",
     "Checklist.md",
     "Companies.md",
-    "DotNet Ques - Imp.md",
-    "Encapsulation.md",
-    "Middleware.md",
     "Nice List.md",
     "OOPs.md",
     "README.md",
